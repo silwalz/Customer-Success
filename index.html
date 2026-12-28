@@ -38,6 +38,11 @@
         .case-summary { font-size: 0.925rem; color: var(--text-secondary); line-height: 1.65; margin-bottom: 1.25rem; }
         .case-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; }
         .tag { font-size: 0.75rem; color: var(--text-secondary); background: var(--pill-bg); padding: 0.25rem 0.6rem; border-radius: 4px; font-weight: 500; border: 1px solid #e4e4e7; }
+        .process-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; }
+        .process-step { background: var(--surface); padding: 1.25rem; border: 1px solid var(--border); border-radius: 6px; }
+        .step-num { font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 700; color: var(--text-muted); margin-bottom: 0.5rem; }
+        .step-name { font-weight: 600; font-size: 0.95rem; margin-bottom: 0.35rem; }
+        .step-text { font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; }
         footer { margin-top: 5rem; padding-top: 2rem; border-top: 1px solid var(--border); font-size: 0.8rem; color: var(--text-muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
     </style>
 </head>
@@ -87,6 +92,31 @@
                             <p class="case-summary">Segmentação de carteira, réguas por gatilho, IA com revisão humana e guardrails de métricas para SaaS B2B.</p>
                             <div class="case-tags"><span class="tag">Customer Success</span><span class="tag">CS Ops</span><span class="tag">Churn</span><span class="tag">CRM & Automação</span><span class="tag">Experimentação</span></div>
                         </article>
+                    </div>
+                </section>
+                <section>
+                    <div class="section-header"><span>Framework de trabalho</span><span class="sub-count">Metodologia</span></div>
+                    <div class="process-list">
+                        <div class="process-step">
+                            <div class="step-num">01</div>
+                            <div class="step-name">Onboarding, Handoff & Ativação</div>
+                            <div class="step-text">Transição limpa do comercial para o CS, alinhamento de expectativas e success plan inicial, leitura de sinais de adoção e mapeamento de atritos no primeiro contato.</div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-num">02</div>
+                            <div class="step-name">Saúde da Conta, Playbooks & Risco</div>
+                            <div class="step-text">Segmentação de carteira, health score, análise de sentimento e detecção precoce de churn com gatilhos de CRM, automações assistidas por IA (com revisão humana) e planos de resgate.</div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-num">03</div>
+                            <div class="step-name">Rituais, Relacionamento & VoC</div>
+                            <div class="step-text">Condução de check-ins, QBRs/EBRs e ponte contínua entre cliente, suporte e produto para transformar feedback recorrente em ajustes de jornada e SLA.</div>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-num">04</div>
+                            <div class="step-name">Retenção, Expansão & Evolução</div>
+                            <div class="step-text">Acompanhamento de churn, NRR, NPS/CSAT e coortes em dashboards (Looker Studio/SQL), janelas de upsell/cross-sell baseadas em valor e ciclos de experimentação.</div>
+                        </div>
                     </div>
                 </section>
             </main>
