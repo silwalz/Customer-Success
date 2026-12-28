@@ -33,22 +33,23 @@
 <body>
     <div class="container">
         <a href="./" class="back-link">← Voltar para o Portfólio</a>
-        <div class="case-category">03 / CS Ops & Prevenção de Churn</div>
-        <h1>CS Ops & Retenção — Arquitetura de Jornadas e Prevenção de Churn (Estudo de Caso)</h1>
+        <div class="case-category">03 / Estudo de caso fictício · CS Ops</div>
+        <h1>Arquitetura de jornadas e prevenção de churn em SaaS B2B</h1>
+        <div class="highlight-box"><strong>Estudo de caso fictício.</strong> Empresa, dados, entrevistas e números foram criados para demonstrar meu raciocínio em Customer Success. Não são resultados obtidos em um cliente real.</div>
         <div class="meta-grid">
-            <div class="meta-item"><strong>Papel</strong><span>Customer Success Ops / Product Ops</span></div>
+            <div class="meta-item"><strong>Papel simulado</strong><span>Customer Success Ops</span></div>
             <div class="meta-item"><strong>Escopo</strong><span>Segmentação, CRM, IA & Experimentação</span></div>
             <div class="meta-item"><strong>Natureza</strong><span>Estudo de Caso (SaaS B2B fictício)</span></div>
         </div>
 
         <h2>1. Contexto e Problema</h2>
-        <p>Na operação fictícia da <strong>PulseDesk</strong> (SaaS B2B de atendimento e operação para PMEs), o pós-venda apresentava dois sinais de alerta: fricção operacional recorrente (elogios ao produto convivendo com lentidão/baixa resolutividade de suporte, atrito entre app e web e ruídos de expectativa no handoff) e uma jornada homogênea, sem segmentação entre contas novas, neutras, em risco e promotoras.</p>
+        <p>Na operação fictícia da <strong>PulseDesk</strong> (SaaS B2B de atendimento e operação para PMEs), o pós-venda apresenta dois sinais de alerta: fricção operacional recorrente (elogios ao produto convivendo com lentidão/baixa resolutividade de suporte, atrito entre app e web e ruídos de expectativa no handoff) e uma jornada homogênea, sem segmentação entre contas novas, neutras, em risco e promotoras.</p>
         <div class="highlight-box">
             <strong>Objetivo do case:</strong> Desenhar uma operação de CS por segmentos com gatilhos no CRM, apoio de IA com revisão humana e métricas principais combinadas com contrapartidas (guardrails).
         </div>
 
         <h2>2. Diagnóstico e Segmentação da Carteira</h2>
-        <p>A partir da leitura comportamental, notas de satisfação e feedback textual, a carteira foi dividida em 4 perfis operacionais:</p>
+        <p>Com base em comportamento de uso, notas de satisfação e feedback textual, a proposta divide a carteira em 4 perfis operacionais:</p>
         <ul>
             <li><strong>Novo (Onboarding):</strong> recém-convertido com setup incompleto; foco em handoff claro, ativação e redução de atrito inicial.</li>
             <li><strong>Neutro / Base:</strong> uso moderado ou esporádico e NPS 7–8; foco em descoberta de recursos subutilizados e cross-sell contextual.</li>
@@ -57,7 +58,7 @@
         </ul>
 
         <h2>3. Arquitetura de Fluxos e Automações (CRM + IA)</h2>
-        <p>A rotina foi estruturada em board Kanban de pós-venda e renovações (com revisão pré-renovação antecipada) e regras de entrada por gatilho:</p>
+        <p>A rotina proposta usa um board Kanban de pós-venda e renovações (com revisão pré-renovação antecipada) e regras de entrada por gatilho:</p>
         <ul>
             <li><strong>Onboarding (D+1 a D+30):</strong> boas-vindas com resumo do combinado na venda, check-in guiado (D+7), CES/CSAT (D+14) e sugestão leve de módulo complementar após ativação.</li>
             <li><strong>Engajamento / Neutros (régua de 30 dias):</strong> dica de recurso subutilizado (D+0), case de uso (D+10), oficina/webinar (D+20) e oferta de cross-sell (D+30).</li>
@@ -69,12 +70,12 @@
         <h2>4. Plano de Experimentação e Métricas</h2>
         <table>
             <thead>
-                <tr><th>Frente</th><th>Desenho do Experimento</th><th>Métricas Principais</th><th>Guarda-Chuva (Contrapartida)</th></tr>
+                <tr><th>Frente</th><th>Desenho do Experimento</th><th>Métricas Principais</th><th>Contrapartida (guardrail)</th></tr>
             </thead>
             <tbody>
                 <tr><td><strong>Suporte / Resgate</strong></td><td>Piloto 50/50 por fila (3 semanas)</td><td>FRT, FCR, CSAT pós-ticket</td><td>Taxa de reabertura e AHT</td></tr>
-                <tr><td><strong>Descoberta / Web-App</strong></td><td>Teste A/B em busca e categorias (2–4 semanas)</td><td>Tempo até o clique, buscas sem resultado, conversão</td><td>Abandono no checkout e latência</td></tr>
-                <tr><td><strong>Expansão / Retenção</strong></td><td>Coorte elegível vs. controle (60 dias)</td><td>Recompra/renovação, conversão de upsell, NPS</td><td>Margem bruta e canibalização de preço cheio</td></tr>
+                <tr><td><strong>Descoberta / Web-App</strong></td><td>Teste A/B em busca e categorias (2–4 semanas)</td><td>Tempo até o primeiro valor, buscas sem resultado, ativação</td><td>Abertura de tickets e latência</td></tr>
+                <tr><td><strong>Expansão / Retenção</strong></td><td>Coorte elegível vs. controle (60 dias)</td><td>Renovação, conversão de upsell, NPS</td><td>Margem bruta e canibalização de preço cheio</td></tr>
             </tbody>
         </table>
 
@@ -86,7 +87,7 @@
 
         <h2>6. Aprendizados, Limitações e Próximos Passos</h2>
         <ul>
-            <li><strong>Premissa explícita:</strong> por misturar sinais de app, site e entrega, o estudo assume escopo omnichannel e trata metas/resultados como hipotéticos (não como KPI real de empresa).</li>
+            <li><strong>Premissa explícita:</strong> o estudo mistura sinais de app e web e trata todas as metas como hipotéticas, não como KPIs de uma empresa real.</li>
         </ul>
 
         <div style="margin-top: 3.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border);">
